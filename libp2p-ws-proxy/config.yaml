@@ -1,7 +1,7 @@
 name: "Libp2p <-> WS Proxy"
 description: "Add-on to run Libp2p-ws proxy"
 version: "1.0.2"
-url: https://github.com/PinoutLTD/addon-libp2p-ws-proxy
+url: https://github.com/PinoutLimited/addon-libp2p-ws-proxy
 slug: "libp2p-proxy"
 init: false
 arch:
@@ -14,4 +14,4 @@ startup: services
 ports:
   8888/tcp: 8888
   9999/tcp: 9999
-image: ghcr.io/pinoutltd/addon-libp2p-ws-proxy-{arch}
+image: ghcr.io/pinoutlimited/addon-libp2p-ws-proxy-{arch}
